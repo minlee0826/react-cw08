@@ -1,38 +1,34 @@
 .App {
   text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.counter {
+  margin-top: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.filtered-list {
+  margin-top: 40px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.filtered-list input {
+  padding: 5px;
+  margin-bottom: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+.filtered-list button {
+  margin: 0 5px;
+  padding: 5px 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* remove the weird empty bullets / make list nice */
+.filtered-list ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.filtered-list li {
+  margin: 2px 0;
 }
